@@ -1,5 +1,5 @@
-const VERSION = "0a427af4b1b7e134";
-const FILES = ["assets/index-Bnmbd1-6.js","assets/index-okeGgu8D.css","icon-192.png","icon-512.png","index.html","manifest.webmanifest"];
+const VERSION = "00040abf3ceb281c";
+const FILES = ["assets/index-DtWHlNGc.js","assets/index-_Qi8UtF3.css","icon-192.png","icon-512.png","index.html","manifest.webmanifest"];
 const scope = self.registration.scope;
 const prefix = 'liftlog:' + scope + ':';
 const cacheName = prefix + VERSION;
